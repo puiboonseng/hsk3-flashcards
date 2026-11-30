@@ -9,11 +9,12 @@ Open `index.html` in a browser, or use the deployed site. No build step.
 - The front shows Chinese only.
 - Flip the card for tone-marked pinyin, the meaning, and a short note.
 - **Perfect (word + tone)** raises that card’s strength by 1, up to 5.
+- **Word, wrong tone** means the word was right and the tone was not. A new card moves to strength 1. A card already at 4 or 5 drops to 3, so it leaves Mastered and stays in practice. Strength in between stays put.
 - **Didn’t remember** lowers strength by 2, down to 0.
 - Weaker cards are drawn more often. Strength is stored in this browser’s `localStorage`.
 - Mastered means strength 5. Learning is 1–4. New is 0.
 
-Keyboard: Space or Enter flips. `1` is Perfect. `2` is Didn’t remember.
+Keyboard: Space or Enter flips. `1` is Perfect. `2` is Word, wrong tone. `3` is Didn’t remember.
 
 ## Deck
 
