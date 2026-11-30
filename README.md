@@ -7,7 +7,7 @@ Open `index.html` in a browser, or use the deployed site. No build step.
 ## How a review works
 
 - The front shows Chinese only.
-- Flip the card for tone-marked pinyin, the meaning, and a short note.
+- Flip the card for tone-marked pinyin, the meaning, and a short note. The Chinese stays on the card.
 - **Perfect (word + tone)** raises that card’s strength by 1, up to 5.
 - **Word, wrong tone** means the word was right and the tone was not. A new card moves to strength 1. A card already at 4 or 5 drops to 3, so it leaves Mastered and stays in practice. Strength in between stays put.
 - **Didn’t remember** lowers strength by 2, down to 0.

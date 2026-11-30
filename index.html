@@ -101,7 +101,8 @@
   }
   .prompt.long { font-size: clamp(1.45rem, 4.4vw, 2.15rem); line-height: 1.45; }
   .hint { margin: 28px 0 0; color: var(--muted); font-size: 0.95rem; }
-  .back { margin-top: 42px; }
+  .back { margin-top: 36px; }
+  .back .prompt { margin-top: 0; margin-bottom: 4px; }
   .py { font-size: clamp(1.35rem, 3.5vw, 1.9rem); margin: 0 0 10px; letter-spacing: 0.01em; }
   .meaning { font-size: 1.25rem; margin: 0; }
   .note {
@@ -339,7 +340,8 @@ function show(card) {
 function flip() {
   if (!current || flipped) return;
   flipped = true;
-  face.innerHTML = `<div class="back"><p class="py">${colorPinyin(current.pinyin)}</p><p class="meaning">${current.meaning}</p><div class="note">${current.note}</div></div>`;
+  const long = current.hanzi.length > 8;
+  face.innerHTML = `<div class="back"><div class="prompt han${long ? " long" : ""}">${current.hanzi}</div><p class="py">${colorPinyin(current.pinyin)}</p><p class="meaning">${current.meaning}</p><div class="note">${current.note}</div></div>`;
   setRatingEnabled(true);
   document.getElementById("card").setAttribute("aria-label", `${current.hanzi}, ${current.pinyin}, ${current.meaning}`);
 }
